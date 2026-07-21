@@ -14,7 +14,7 @@ from database import engine, get_db
 
 
 railway_models.Base.metadata.create_all(bind=engine)
-app = FastAPI(title="API Railway de prediccion")
+app = FastAPI(title="API Railway de prediccion JM")
 
 try:
     model = load("linear_regression.joblib")
