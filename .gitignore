@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+test.db
+*.sqlite3
+tmp/
+.agents
+docs
+Evidencias
+.env.example
+*.pdf"

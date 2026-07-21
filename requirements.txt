@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+joblib
+scikit-learn==1.8.0
+pandas
+psycopg2-binary
+pytz
+python-multipart
+railway
